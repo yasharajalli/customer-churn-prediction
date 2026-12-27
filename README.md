@@ -1,9 +1,4 @@
-# customer-churn-prediction
-## Problem
-## Data
-## Cleaning
-## Method
-## Results
+# Customer Churn Prediction
 
 A machine learning project that predicts which telecom customers are likely to leave the company (churn), and what factors are linked to leaving.
 
